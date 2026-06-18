@@ -2,9 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
 
 :root {
-  --primary-color: #247F73; /* Roxo principal */
+  --primary-color: #247F73; 
   --primary-hover: #1B5F56;
-  --bg-color: #08211D; /* Fundo cinza claro */
+  --bg-color: #08211D; 
   --text-color: #C7DBE6;
   --card-bg: #5D737E;
 }
